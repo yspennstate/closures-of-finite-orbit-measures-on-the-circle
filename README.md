@@ -8,4 +8,4 @@ Let a finitely generated semigroup of integers act on the circle by multiplicati
 
 Paper: [closures-of-finite-orbit-measures-on-the-circle.pdf](closures-of-finite-orbit-measures-on-the-circle.pdf)
 
-DOI: [10.5281/zenodo.25675469](https://doi.org/10.5281/zenodo.25675469)
+DOI: [10.5281/zenodo.25677738](https://doi.org/10.5281/zenodo.25677738)
